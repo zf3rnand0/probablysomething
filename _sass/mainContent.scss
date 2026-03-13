@@ -1,5 +1,5 @@
 .mainbar > * {
-	margin: 10px;
+	margin:  10px;
 }
 
 .mainContentTitle {
@@ -16,7 +16,7 @@
 	border-radius: 3px;
 	padding: 20px;
 	margin-top: -25px;
-	width: 800px;
 	position: relative;
 	z-index: 1;
+	text-wrap: stable;
 }
