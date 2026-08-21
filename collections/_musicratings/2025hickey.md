@@ -7,7 +7,7 @@ contentArtist: Royel Otis
 contentYear: 2025
 albumCover: "/assets/images/covers/hickey.jpg"
 review: false
-format: "streaming"
+format: "cd"
 ---
 
 Review coming soon™
