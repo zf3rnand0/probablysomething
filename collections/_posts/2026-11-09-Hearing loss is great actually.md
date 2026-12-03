@@ -2,7 +2,7 @@
 title: Hearing loss is great, actually
 layout: blog
 author: ProbablyIdiot
-contentTitle: New site coming soon!
+contentTitle: Hearing loss is great, actually
 colour: "#f50070"
 customStyle: "/assets/css/post.css"
 ---
